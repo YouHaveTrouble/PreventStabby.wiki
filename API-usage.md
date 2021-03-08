@@ -40,7 +40,7 @@ dependencies {
 
 For all API methods here you can provide a Player object or player UUID object.
 
-API will be 
+API will be improved in the future, consistency not guaranteed between major versions!
 
 ### Set player's PvP toggle state
 
