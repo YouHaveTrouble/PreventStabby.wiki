@@ -4,5 +4,6 @@
   <ul>
     <li><a href="https://github.com/YouHaveTrouble/TogglePvP/wiki/Developer-API#setting-up-dependencies">Setting Up Dependencies<a/></li>
     <li><a href="https://github.com/YouHaveTrouble/TogglePvP/wiki/Developer-API#api-usage">API Usage<a/></li>
+    <li><a href="https://github.com/YouHaveTrouble/TogglePvP/wiki/Developer-API#events">Events</a></li>
   </ul>
 </ul>
