@@ -71,3 +71,27 @@ boolean hasloginProtection = hasLoginProtection(player);
 ```java
 boolean isInCombat = isInCombat(player);
 ```
+
+# Events
+
+### PlayerEnterCombatEvent
+
+Called when player enters pvp combat. If cancelled, player will not be put in combat. Example use:
+
+```java
+@EventHandler(ignoreCancelled = true)
+public void onPlayerJoin(PlayerEnterCombatEvent event) {
+    // do stuff
+}
+```
+
+### PlayerLeaveCombatEvent
+
+Called when player leaves pvp combat. If cancelled, combat time will be refreshed for the combat time set in plugin config. Example use:
+
+```java
+@EventHandler(ignoreCancelled = true)
+public void onPlayerJoin(PlayerLeaveCombatEvent event) {
+    // do stuff
+}
+```
