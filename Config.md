@@ -24,5 +24,11 @@ Time (in seconds) that player can't be harmed by other player after teleporting
 #### punish_for_combat_logout
 Kill the player if they log out during combat. Allows to set custom announce message when player logs out during combat.
 
+#### snowballs_do_knockback
+Set to true if snowballs should cause knockback to players
+
+#### eggs_do_knockback
+Set to true if eggs should cause knockback to players
+
 #### cache_time
 Time (in seconds) to keep player data in memory when players goes offline. This is used for checking if offline players pvp state. Adjust only if you know what you're doing. NEVER set to less than 6.
