@@ -24,6 +24,12 @@ Time (in seconds) that player can't be harmed by other player after teleporting
 #### punish_for_combat_logout
 Kill the player if they log out during combat. Allows to set custom announce message when player logs out during combat.
 
+#### block-in-combat.block-commands
+Set up for selected commands to be blocked while player is in combat.
+
+#### block-in-combat.block-teleports
+Set if players should be denied teleportation attempts while in combat. WARNING! This blocks ALL teleport attempts, even ones called by plugins. It may have unforseen consequences for plugins like worldguard that teleport player to push them back.
+
 #### snowballs_do_knockback
 Set to true if snowballs should cause knockback to players
 
