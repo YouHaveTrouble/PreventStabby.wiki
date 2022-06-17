@@ -72,6 +72,16 @@ boolean hasloginProtection = hasLoginProtection(player);
 boolean isInCombat = isInCombat(player);
 ```
 
+### Check if pvp is currently forced. Enum value NONE means the PvP is not forced.
+```java
+Pvpstate pvpState = getForcedPvpState();
+```
+
+### Sets forced PvP state until server restart or changed with override command or this method.
+```java
+TogglePvpAPI.setForcedPvpState(PvpState newForcedPvpState);
+```
+
 # Events
 
 ### PlayerEnterCombatEvent
