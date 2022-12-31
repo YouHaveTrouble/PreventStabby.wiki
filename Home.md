@@ -1,1 +1,1 @@
-Welcome to the TogglePvP wiki!
+Welcome to the PreventStabby wiki!
