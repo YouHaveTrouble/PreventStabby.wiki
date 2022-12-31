@@ -3,3 +3,6 @@ If player is in combat, it takes placeholder_combat_time message and replaces %t
 
 #### `%preventstabby_in_combat%`
 Displays true if player is in combat and false otherwise.
+
+#### `%preventstabby_pvp%`
+Displays true if player has pvp enabled, false otherwise.
