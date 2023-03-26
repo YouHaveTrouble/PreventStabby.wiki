@@ -15,7 +15,7 @@ Replace `VERSION` with latest version visible here:
 
 <dependency>
     <groupId>com.github.YouHaveTrouble</groupId>
-    <artifactId>TogglePvP</artifactId>
+    <artifactId>PreventStabby</artifactId>
     <version>VERSION</version>
 </dependency>
 ```
@@ -31,7 +31,7 @@ allprojects {
 }
 
 dependencies {
-    implementation 'com.github.YouHaveTrouble:TogglePvP:VERSION'
+    implementation 'com.github.YouHaveTrouble:PreventStabby:VERSION'
 }
 ```
 
@@ -45,41 +45,41 @@ API will be improved in the future, consistency not guaranteed between major ver
 ### Set player's PvP toggle state
 
 ```java
-TogglePvpAPI.setPvpEnabled(player, true);
+PreventStabbyAPI.setPvpEnabled(player, true);
 ```
 
 ### Get player's PvP toggle state
 
 ```java
-boolean state = TogglePvpAPI.getPvpEnabled(player);
+boolean state = PreventStabbyAPI.getPvpEnabled(player);
 ```
 
 ### Check if player can damage another player
 The boolean at the end decides if the deny message should be sent to attacker in case they can't damage the victim.
 ```java
 
-boolean canDamage = TogglePvpAPI.canDamage(playerAttacker, playerVictim, false);
+boolean canDamage = PreventStabbyAPI.canDamage(playerAttacker, playerVictim, false);
 ```
 
 ### Check if player has login protection
-This check is included in TogglePvpAPI#canDamage(), but in case you need to check for that specifically here's the method for that
+This check is included in PreventStabbyAPI#canDamage(), but in case you need to check for that specifically here's the method for that
 ```java
-boolean hasloginProtection = hasLoginProtection(player);
+boolean hasloginProtection = PreventStabbyAPI.hasLoginProtection(player);
 ```
 
 ### Check if player is in combat with other player
 ```java
-boolean isInCombat = isInCombat(player);
+boolean isInCombat = PreventStabbyAPI.isInCombat(player);
 ```
 
 ### Check if pvp is currently forced. Enum value NONE means the PvP is not forced.
 ```java
-Pvpstate pvpState = getForcedPvpState();
+Pvpstate pvpState = PreventStabbyAPI.getForcedPvpState();
 ```
 
 ### Sets forced PvP state until server restart or changed with override command or this method.
 ```java
-TogglePvpAPI.setForcedPvpState(PvpState newForcedPvpState);
+PreventStabbyAPI.setForcedPvpState(PvpState newForcedPvpState);
 ```
 
 # Events
