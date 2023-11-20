@@ -7,7 +7,7 @@ Replace `VERSION` with latest version visible here:
 
 ```xml
 <repositories>
-    <repository
+    <repository>
         <id>jitpack.io</id>
 	<url>https://jitpack.io</url>
     </repository>
